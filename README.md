@@ -27,7 +27,7 @@ Chương trình C++ cài đặt đồ thị bản đồ giao thông theo hai cá
 
 ### Cách 1: Ma trận kề
 
-Dùng mảng hai chiều `a[N+1][N+1]`. `a[u][v] = 1` nếu có đường nối u và v, ngược lại bằng 0. Đồ thị vô hướng nên ma trận đối xứng.
+Dùng mảng 2 chiều `a[N+1][N+1]`. `a[u][v] = 1` nếu có đường nối u và v, ngược lại bằng 0. Đồ thị vô hướng nên ma trận đối xứng.
 
 ### Cách 2: Danh sách liên kết (danh sách kề)
 
